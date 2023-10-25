@@ -1,5 +1,3 @@
-### Welcome to the Roommates Dialog Editor wiki!
-
 This project is a full dialog editor for my game **Roommates**
 
 The project features some features as:
