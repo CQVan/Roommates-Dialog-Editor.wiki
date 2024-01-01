@@ -1,4 +1,4 @@
-This project is a full dialog editor for my game **Roommates**
+This project is a full dialog editor for the game **Roommates**
 
 The project features some features as:
 
